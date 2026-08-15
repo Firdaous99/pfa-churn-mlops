@@ -1,0 +1,19 @@
+# Environnement virtuel
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Modèles sauvegardés
+models/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
